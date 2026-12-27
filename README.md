@@ -4,7 +4,17 @@
 <img src=/assets/nmap.jpg alt="Centered image" width="500">
 </p>
 
-If you want to display a youtube video or a random image in a tv you can try this repo.  
+> If you want to display a Youtube video or a random image in a TV, you can try this repo.
+
+-----
+
+### Prerequisites
+
+- Linux
+- Nmap
+- A TV with Google Cast built in, or a Chromecast
+- uvx
+-----
 
 Use this command to display your network IP:
 
@@ -28,7 +38,7 @@ This prompt will display the image on your TV.
 
      ~$ uvx catt -d $tv cast /tmp/image.png
      Casting local file /tmp/image.png...
-     Showing "lol" on "Smart TV Pro"...
+     Showing "image" on "Smart TV Pro"...
      Serving local file(s).
      000.000.0.000 - - [28/Dec/2026 01:37:10] "GET /?loaded_from_catt HTTP/1.1" 200 - image/png - 175.97 KB
 
