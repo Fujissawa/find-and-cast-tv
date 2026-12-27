@@ -1,19 +1,38 @@
 # find-and-cast-tv
 
+<p align="center">
+<img src=/assets/nmap.jpg alt="Centered image" width="500">
+</p>
+
+If you want to display a youtube video or a random image in a tv you can try this repo.  
+
+Use this command to display your network IP:
+
      ~$ ip route | grep default
-     ~$ nmap -sn 192.168.3.1/24 
-     ~$ tv=192.168.3.126
+
+When you use nmap, you'll see different IP addresses. Probably the are some interesting tools that help you to find the TV address easier, but I tested which one.
+
+     ~$ nmap -sn 000.000.00.0/24 
+
+"ufx" means uncomplicated firewall. This prompt is allowing your TV to access my image file.
+ 
+                               1. PC → TV:   
+                               2. TV → PC:  
+
+     ~$ tv=000.000.0.000
      ~$ cp ~/ピクチャ/スクリーンショット/lol.png /tmp/lol.png
-     
      ~$ sudo ufw allow from $tv to any port 45000:47000 proto tcp
-     Rule added
-     
-     ~$ uvx catt -d $tv cast /tmp/lol.png
-     Casting local file /tmp/lol.png...
+        Rule added
+
+This prompt will display the image on your TV.
+
+     ~$ uvx catt -d $tv cast /tmp/image.png
+     Casting local file /tmp/image.png...
      Showing "lol" on "Smart TV Pro"...
      Serving local file(s).
-     192.000.0.000 - - [28/Dec/2026 01:37:10] "GET /?loaded_from_catt HTTP/1.1" 200 - image/png - 175.97 KB
-     
-     ~$ sudo ufw status numbered
+     000.000.0.000 - - [28/Dec/2026 01:37:10] "GET /?loaded_from_catt HTTP/1.1" 200 - image/png - 175.97 KB
 
+Don't forget to delet the ufw rule.
+
+     ~$ sudo ufw status numbered
      ~$ sudo ufw delete 1
