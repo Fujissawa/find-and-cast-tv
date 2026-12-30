@@ -20,7 +20,7 @@ Use this command to display your network IP:
 
      ~$ ip route | grep default
 
-When you use nmap, you'll see different IP addresses. Probably the are some interesting tools that help you to find the TV address easier, but I tested which one.
+When you use nmap, you'll see different IP addresses. Probably there are some interesting tools that will help you to find the TV address easier, but I tested each one.
 
      ~$ nmap -sn 000.000.00.0/24 
 
@@ -42,7 +42,7 @@ This prompt will display the image on your TV.
      Serving local file(s).
      000.000.0.000 - - [28/Dec/2026 01:37:10] "GET /?loaded_from_catt HTTP/1.1" 200 - image/png - 175.97 KB
 
-Don't forget to delet the ufw rule.
+Don't forget to delete the ufw rule.
 
      ~$ sudo ufw status numbered
      ~$ sudo ufw delete 1
